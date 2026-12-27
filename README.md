@@ -2,7 +2,7 @@
 
 A 3D browser game about carrying wishes into the night sky.
 
-**Play:** ADD-YOUR-GITHUB-PAGES-LINK
+**Play:** https://raeeda246.github.io/Wishes-Of-Yi-Peng/
 
 ## Overview and objectives
 Release a paper lantern in time with the music, then fly it and gather as many wishes as you can before the flame dies. The aim is a calm, emotional game that still asks for skill.
@@ -61,7 +61,7 @@ vendor/three/       Three.js and its licence
 **Performance:** instanced crowd, point-cloud distant lanterns, capped pixel ratio, no bloom on phones.
 
 ## Installation and running
-1. `git clone YOUR-REPOSITORY-URL`
+1. `git clone https://github.com/raeeda246/Wishes-Of-Yi-Peng`
 2. Open `index.html` in a modern browser, or run `python -m http.server` in the folder and visit `http://localhost:8000`.
 
 No dependencies to install.
