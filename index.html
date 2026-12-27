@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wishes of Yi Peng</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="rim"></div>
+<div id="hud" class="ui" hidden><div id="score"></div><div id="fuel"><i></i></div></div>
+<div id="msg" class="ui"></div>
+<div id="ring" hidden></div>
+<div id="title" class="ui panel">
+  <h1>Wishes of Yi Peng</h1>
+  <p>Hold to fill your lantern. Let go when the music swells and the ring is full.</p>
+  <input id="mine" maxlength="48" placeholder="Write your own wish (optional)"><br>
+  <button id="start">Light my lantern</button>
+</div>
+<div id="end" class="ui panel" hidden><h1 id="final"></h1><p id="best"></p><button id="again">Release again</button></div>
+
+<script>
+addEventListener('error', e => {
+  if (!e.message && e.target.tagName !== 'SCRIPT') return; // a missing font is harmless
+  document.getElementById('msg').textContent = 'Game error: ' + (e.message || 'a file did not load. Check your connection and reload.');
+}, true);
+</script>
+<script src="vendor/three/three.min.js"></script>
+<script src="vendor/three/CopyShader.js"></script>
+<script src="vendor/three/LuminosityHighPassShader.js"></script>
+<script src="vendor/three/EffectComposer.js"></script>
+<script src="vendor/three/RenderPass.js"></script>
+<script src="vendor/three/ShaderPass.js"></script>
+<script src="vendor/three/UnrealBloomPass.js"></script>
+<script src="js/config.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/environment.js"></script>
+<script src="js/fireworks.js"></script>
+<script src="js/crowd.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/world.js"></script>
+<script src="js/state.js"></script>
+<script src="js/input.js"></script>
+<script src="js/phases.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
