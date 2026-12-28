@@ -69,7 +69,6 @@ No dependencies to install.
 ## Credits and references
 - [Three.js](https://threejs.org) r128, MIT licence (see `vendor/three/LICENSE`).
 - Textures, models and music are generated in code; no external art or audio files.
-- Built with help from Claude (Anthropic), an AI tool.
 
 ## License
 MIT, see `LICENSE`.
